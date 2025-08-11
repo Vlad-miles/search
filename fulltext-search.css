@@ -1,0 +1,229 @@
+/* Основные стили для поиска */
+.bd-crosspage-search {
+    margin-bottom: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.bd-crosspage-search .search-header {
+    position: relative;
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.bd-crosspage-search .search-input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.bd-crosspage-search .search-input:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+.bd-crosspage-search .advanced-search-btn {
+    margin-left: 10px;
+    padding: 10px 15px;
+    background: #f0f0f1;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #2271b1;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.bd-crosspage-search .advanced-search-btn:hover {
+    background: #e0e0e0;
+}
+
+.bd-crosspage-search .advanced-search-btn.active {
+    background: #2271b1;
+    color: white;
+    border-color: #2271b1;
+}
+
+.bd-crosspage-search .search-loading {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none;
+}
+
+.bd-crosspage-search .search-loading.active {
+    display: block;
+}
+
+/* Стили для расширенного поиска */
+.bd-crosspage-search .advanced-search-filters {
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.bd-crosspage-search .filter-group {
+    margin-bottom: 15px;
+}
+
+.bd-crosspage-search .filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.bd-crosspage-search .filter-group select,
+.bd-crosspage-search .filter-group input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.bd-crosspage-search .apply-filters-btn {
+    padding: 8px 15px;
+    background: #2271b1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.bd-crosspage-search .apply-filters-btn:hover {
+    background: #135e96;
+}
+
+/* Стили для результатов */
+.bd-crosspage-search .search-results {
+    max-height: 500px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+}
+
+.bd-crosspage-search .result-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.2s;
+}
+
+.bd-crosspage-search .result-item:hover {
+    background: #f9f9f9;
+}
+
+.bd-crosspage-search .result-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.bd-crosspage-search .result-favicon {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.bd-crosspage-search .result-title {
+    flex: 1;
+    font-weight: 600;
+    color: #2271b1;
+    text-decoration: none;
+}
+
+.bd-crosspage-search .result-title:hover {
+    text-decoration: underline;
+}
+
+.bd-crosspage-search .result-category {
+    padding: 2px 8px;
+    background: #f0f0f1;
+    border-radius: 3px;
+    font-size: 12px;
+    color: #50575e;
+}
+
+.bd-crosspage-search .result-context {
+    color: #50575e;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.bd-crosspage-search .result-date {
+    font-size: 12px;
+    color: #757575;
+    margin-bottom: 5px;
+}
+
+.bd-crosspage-search .result-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.bd-crosspage-search .result-tags .tag {
+    padding: 2px 6px;
+    background: #f0f0f1;
+    border-radius: 3px;
+    font-size: 12px;
+    color: #50575e;
+}
+
+/* Подсветка результатов */
+.bd-crosspage-search .highlight {
+    background-color: var(--highlight-color, #fff8c5);
+    padding: 0 2px;
+    border-radius: 2px;
+}
+
+/* Статус поиска */
+.bd-crosspage-search .search-status {
+    padding: 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.bd-crosspage-search .no-results {
+    padding: 20px;
+    text-align: center;
+    color: #757575;
+}
+
+/* Стили для выбранных меток */
+.bd-crosspage-search .selected-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.bd-crosspage-search .selected-tags .tag {
+    padding: 2px 6px 2px 8px;
+    background: #e0e0e0;
+    border-radius: 3px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+}
+
+.bd-crosspage-search .selected-tags .remove-tag {
+    cursor: pointer;
+    margin-left: 4px;
+    color: #757575;
+}
+
+.bd-crosspage-search .selected-tags .remove-tag:hover {
+    color: #d63638;
+}
